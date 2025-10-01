@@ -1,0 +1,331 @@
+.header {
+  background-color: #ffffff;
+  overflow: hidden;
+  width: 100%;
+  min-width: 1440px;
+  min-height: 1024px;
+  position: relative;
+}
+
+.header .rectangle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1440px;
+  height: 1024px;
+  background-color: #d1dee6;
+}
+
+.header .div {
+  position: absolute;
+  top: 49px;
+  left: 1218px;
+  width: 185px;
+  height: 975px;
+  background-color: #f5f9fb;
+}
+
+.header .m-u-s-i-c {
+  position: absolute;
+  top: 149px;
+  left: 1180px;
+  width: 271px;
+  font-family: "Irish Grover-Regular", Helvetica;
+  font-weight: 400;
+  color: #9dbacc;
+  font-size: 128px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.header .img {
+  position: absolute;
+  top: 135px;
+  left: 269px;
+  width: 864px;
+  height: 889px;
+}
+
+.header .line {
+  position: absolute;
+  top: 317px;
+  left: 297px;
+  width: 793px;
+  height: 1px;
+  object-fit: cover;
+}
+
+.header .text-wrapper {
+  position: absolute;
+  top: 135px;
+  left: 22px;
+  width: 1358px;
+  font-family: "Kavoon-Regular", Helvetica;
+  font-weight: 400;
+  color: #7e97a7;
+  font-size: 76px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.header .text-wrapper-2 {
+  position: absolute;
+  top: 223px;
+  left: 297px;
+  font-family: "Kavoon-Regular", Helvetica;
+  font-weight: 400;
+  color: #7d97a7;
+  font-size: 76px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.header .p {
+  position: absolute;
+  top: 367px;
+  left: 323px;
+  width: 755px;
+  font-family: "Kavoon-Regular", Helvetica;
+  font-weight: 400;
+  color: #9dbacc;
+  font-size: 76px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.header .flower {
+  position: absolute;
+  top: 622px;
+  left: 120px;
+  width: 294px;
+  height: 296px;
+}
+/* Original CSS code should be injected here */
+
+.header {
+  background-color: #ffffff;
+  overflow: hidden;
+  width: 100%;
+  min-width: 1440px;
+  min-height: 1024px;
+  position: relative;
+}
+
+.header .rectangle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1440px;
+  height: 1024px;
+  background-color: #d1dee6;
+}
+
+.header .div {
+  position: absolute;
+  top: 49px;
+  left: 1218px;
+  width: 185px;
+  height: 975px;
+  background-color: #f5f9fb;
+}
+
+.header .m-u-s-i-c {
+  position: absolute;
+  top: 149px;
+  left: 1180px;
+  width: 271px;
+  font-family: "Irish Grover-Regular", Helvetica;
+  font-weight: 400;
+  color: #9dbacc;
+  font-size: 128px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.header .m-u-s-i-c span {
+  display: block;
+}
+
+.header .img {
+  position: absolute;
+  top: 135px;
+  left: 269px;
+  width: 864px;
+  height: 889px;
+}
+
+.header .line {
+  position: absolute;
+  top: 317px;
+  left: 297px;
+  width: 793px;
+  height: 1px;
+  border: none;
+  background-color: currentColor;
+  color: #9dbacc;
+}
+
+.header .hero-content {
+  position: relative;
+}
+
+.header .text-wrapper {
+  position: absolute;
+  top: 135px;
+  left: 22px;
+  width: 1358px;
+  font-family: "Kavoon-Regular", Helvetica;
+  font-weight: 400;
+  color: #7e97a7;
+  font-size: 76px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  margin: 0;
+}
+
+.header .text-wrapper-2 {
+  position: absolute;
+  top: 223px;
+  left: 297px;
+  font-family: "Kavoon-Regular", Helvetica;
+  font-weight: 400;
+  color: #7d97a7;
+  font-size: 76px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  margin: 0;
+}
+
+.header .p {
+  position: absolute;
+  top: 367px;
+  left: 323px;
+  width: 755px;
+  font-family: "Kavoon-Regular", Helvetica;
+  font-weight: 400;
+  color: #9dbacc;
+  font-size: 76px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  margin: 0;
+}
+
+.header .flower {
+  position: absolute;
+  top: 622px;
+  left: 120px;
+  width: 294px;
+  height: 296px;
+}
+
+.body {
+  background-color: #ffffff;
+  width: 100%;
+  min-width: 1440px;
+  min-height: 1024px;
+  position: relative;
+}
+
+.body .rectangle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1440px;
+  height: 1024px;
+  background-color: #d2dfe6;
+}
+
+.body .div {
+  position: absolute;
+  top: 0;
+  left: 266px;
+  width: 867px;
+  height: 308px;
+  background-color: #f5f9fc;
+}
+
+.body .text-wrapper {
+  position: absolute;
+  top: -8px;
+  left: 322px;
+  width: 755px;
+  font-family: "Kavoon-Regular", Helvetica;
+  font-weight: 400;
+  color: #9dbacc;
+  font-size: 76px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.body .rectangle-2 {
+  position: absolute;
+  top: 0;
+  left: 1218px;
+  width: 186px;
+  height: 959px;
+  background-color: #f5f9fb;
+}
+
+.body .s-t-u-d-i-o {
+  position: absolute;
+  top: 0;
+  left: 1169px;
+  width: 271px;
+  font-family: "Irish Grover-Regular", Helvetica;
+  font-weight: 400;
+  color: #9dbacc;
+  font-size: 128px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.body .img {
+  position: absolute;
+  top: 368px;
+  left: 250px;
+  width: 883px;
+  height: 591px;
+}
+
+.body .rectangle-3 {
+  position: absolute;
+  top: 415px;
+  left: 291px;
+  width: 801px;
+  height: 437px;
+  object-fit: cover;
+}
+
+.body .ribbon {
+  position: absolute;
+  top: 268px;
+  left: 964px;
+  width: 277px;
+  height: 265px;
+}
+
+.body .star {
+  position: absolute;
+  top: 692px;
+  left: 95px;
+  width: 316px;
+  height: 308px;
+}
+/* Original CSS code should be injected here */
+
+.body .img-container {
+  position: relative;
+}
